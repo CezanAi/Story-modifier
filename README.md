@@ -24,5 +24,5 @@ I built this project as my first step into Python programming while taking the *
 * `README.md`: Project documentation.
 
 ---
-*Created by [Your Username] as part of my coding journey in 2026.*
+*Created by [Cezan] as part of my coding journey in 2026.*
 
